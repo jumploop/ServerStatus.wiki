@@ -71,3 +71,7 @@ docker pull cppla/serverstatus:1.0.1
 first build version for probe VPS , Dedicated servers, ARM, Other Servers
 
 docker pull cppla/serverstatus:1.0.0
+
+
+## Reference
+https://github.com/cppla/ServerStatus/releases
